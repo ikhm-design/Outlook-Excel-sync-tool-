@@ -53,7 +53,8 @@ Excelで予定管理しているのに、Outlookにも手入力していませ�
 3. ツールを実行して同期
 
 詳細な手順は以下をご確認ください
-👉　
+👉
+
 https://www.youtube.com/watch?v=Y5ALhy1aoNw
 ---
 
@@ -98,9 +99,12 @@ A. デフォルトカレンダーに登録されます（※必要に応じて�
 
 より実務で使いやすい機能を追加した有料版を用意しています。
 
-👉（BOOTHリンク）
+👉（BOOTHリンク）※それぞれ順次アップデート中なので、機能に微妙に違いがあります
+
 Outlook版　https://ikhm-design.booth.pm/items/8106311
+
 Google版　https://ikhm-design.booth.pm/items/8064800
+
 ---
 
 ## ■ 開発背景
